@@ -9,3 +9,11 @@ Stuff like
 * I dunno dude I do code lmfao
 
 Hope you like your stay :)
+
+### Important Links !!
+
+[https://www.sourcemodding.com](Sourcemodding.com)
+Has greate GoldSrc, Source and Source 2 tutorials!
+
+[https://discord.gg/b2teuVM](Ricochet Discord)
+The Ricochet community Discord! Talk with us!
