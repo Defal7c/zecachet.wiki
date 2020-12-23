@@ -12,8 +12,8 @@ Hope you like your stay :)
 
 ### Important Links !!
 
-[https://www.sourcemodding.com](Sourcemodding.com)
+[Sourcemodding.com](https://www.sourcemodding.com)
 Has greate GoldSrc, Source and Source 2 tutorials!
 
-[https://discord.gg/b2teuVM](Ricochet Discord)
+[Ricochet Community Discord](https://discord.gg/b2teuVM)
 The Ricochet community Discord! Talk with us!
